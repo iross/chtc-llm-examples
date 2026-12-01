@@ -5,7 +5,7 @@ description = "OCR PDFs to Markdown with the qwen3.8 model hosted at llm.chtc.wi
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "openai==3.55.1",
+    "openai==3.58.0",
     "pillow==13.0.0",
     "pypdfium2==5.15.2",
 ]
@@ -14,14 +14,14 @@ dependencies = [
 pdf-ocr = "pdf_ocr:main"
 
 [build-system]
-requires = ["uv_build>=0.9.10,<0.10.0"]
+requires = ["uv_build>=0.13.9,<0.14.0"]
 build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
     "pytest==9.2.0",
-    "ruff==0.17.5",
-    "ty==0.0.106",
+    "ruff==0.17.6",
+    "ty==0.0.109",
 ]
 
 [tool.ruff]
